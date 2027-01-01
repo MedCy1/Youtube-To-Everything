@@ -13,7 +13,7 @@ publish.workspace = true
 y2e-core = { path = "../y2e-core" }
 tokio = { workspace = true, features = ["rt-multi-thread", "process"] }
 image = { version = "0.25", default-features = false, features = ["jpeg", "webp"] }
-wgpu = { version = "30", default-features = false }
+wgpu = { version = "31", default-features = false }
 dirs = "7"
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
